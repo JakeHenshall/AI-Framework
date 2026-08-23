@@ -1,0 +1,29 @@
+{
+  "_readme": [
+    "EXAMPLE configuration only — this file documents intent; it is NOT active.",
+    "To activate MCP servers for your tooling, copy relevant entries into a real",
+    "mcp.json (gitignored or committed consciously) and fill in real commands.",
+    "",
+    "Rules for any ACTIVE configuration:",
+    "  * Never include credentials, tokens or copied secrets in this file.",
+    "  * Prefer least-privilege / read-only connections.",
+    "  * Grant production write access to nothing by default.",
+    "  * Only configure servers that actually exist in your environment."
+  ],
+  "_suitableServerCategories": {
+    "source-control": "Read-first repo access (issues/PRs). Read-only tokens preferred.",
+    "issue-tracker": "Read/write to the tracker only — never production systems.",
+    "documentation": "Wiki/docs search so agents consult authoritative sources.",
+    "database-inspection": "READ-ONLY schema/data inspection connections. Never the primary write credential.",
+    "browser-testing": "Headless browser control for UI verification.",
+    "deployment-observability": "Read-only deploy logs/metrics/health endpoints."
+  },
+  "mcpServers": {
+    "example-replace-me": {
+      "_note": "Placeholder showing the expected shape. Replace with a real server from its official docs, or delete.",
+      "command": "<command-from-server-docs>",
+      "args": [],
+      "env": {}
+    }
+  }
+}

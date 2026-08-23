@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# Pre-commit hook: lightweight validation only (fast, no network).
+# Install: git config core.hooksPath .githooks
+#
+# This framework ships hooks as INACTIVE documentation-by-script. They are
+# standard git hooks — they run only if you enable them via core.hooksPath.
+# Never extend this with commands that do not exist in the repository.
+
+set -uo pipefail
+fail=0
+
+echo "[pre-commit] checking staged files..."
+if command -v git >/dev/null 2>&1; then
+  # Block obviously secret-looking content from being committed.
+  if git diff --cached -U0 | grep -nE '(BEGIN (RSA|OPENSSH|EC|DSA|PGP) PRIVATE KEY|AKIA[0-9A-Z]{16}|xox[baprs]-[A-Za-z0-9-]{10,}|ghp_[A-Za-z0-9]{36})' >/dev/null 2>&1; then
+    echo "[pre-commit] REFUSING: staged diff looks like it contains a private key or provider token."
+    echo "             If this is a false positive, commit with --no-verify and fix the pattern."
+    fail=1
+  fi
+fi
+
+if [ "$fail" -ne 0 ]; then
+  echo "[pre-commit] FAILED"
+  exit 1
+fi
+echo "[pre-commit] OK"
+exit 0

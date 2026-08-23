@@ -1,0 +1,51 @@
+# Codebase
+
+> A map of this repository: where things live and the conventions a newcomer must follow to feel at home. Describes what **is**, verified against the tree — not what should be.
+
+## Layout
+
+<!-- Regenerate this table whenever top-level structure changes. -->
+
+| Path | Purpose |
+| --- | --- |
+| `AGENTS.md` | Behavioural contract for AI agents and humans |
+| `docs/` | Source-of-truth documentation (this folder) |
+| `docs/decisions/` | Architecture Decision Records |
+| `skills/` | Specialist review procedures |
+| `agents/` | Reviewer prompts for secondary models |
+| `.cursor/rules/` | Cursor-specific rule enforcement |
+| `.ai/` | Disposable working context for agents |
+| `tasks/` | Task specifications |
+| `scripts/` | Operational scripts (verification, scaffolding) |
+| TODO: DEFINE | Application source code location(s) |
+
+## Languages and runtimes
+
+| Language | Version | Where used |
+| --- | --- | --- |
+| TODO: DEFINE | | |
+
+## Conventions
+
+- Formatting and linting are enforced by the project toolchain; run the repository verification command rather than hand-formatting.
+- Names should be clear enough to reduce the need for comments; comments explain *why*, constraints or non-obvious behaviour — never restate code.
+- Prefer existing helpers and patterns in this repo over introducing new ones.
+- Generated/vendor files are never edited by hand unless the project explicitly requires it.
+
+## Where to make common changes
+
+| Task | Start here |
+| --- | --- |
+| Add an endpoint/route | TODO: DEFINE |
+| Change data model | Migrations first — see [DATABASE.md](DATABASE.md) |
+| Add a dependency | Only when existing platform/library functionality is inadequate; document why in the PR |
+| Fix a bug | Evidence-first process in [../skills/debugging/SKILL.md](../skills/debugging/SKILL.md) |
+
+## Related
+
+- Architecture overview: [ARCHITECTURE.md](ARCHITECTURE.md)
+- Testing how-to: [TESTING.md](TESTING.md)
+- Local environment setup: [ENVIRONMENTS.md](ENVIRONMENTS.md)
+
+<!-- ai-framework:project-notes -->
+Add project-specific codebase notes below. Everything above is framework-canonical.

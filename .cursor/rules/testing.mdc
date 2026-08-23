@@ -1,0 +1,17 @@
+---
+description: Testing rules — proportionate coverage, honest verification, no test deletion for green builds.
+globs:
+alwaysApply: true
+---
+
+# Testing
+
+- Changed behaviour gets proportionate coverage.
+- Bug fixes get regression tests where practical.
+- Cover meaningful unhappy paths and boundaries.
+- Never remove or weaken a test purely to get green checks.
+- Run only real project commands; report failures accurately.
+
+Deeper guidance: skills/testing/SKILL.md · docs/TESTING.md
+
+<!-- ai-framework:project-notes -->

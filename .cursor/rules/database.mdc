@@ -1,0 +1,18 @@
+---
+description: Database rules — schema via migrations only, never fabricate tables or columns.
+globs:
+alwaysApply: true
+---
+
+# Database
+
+- Inspect the authoritative schema/migrations before writing queries.
+- Schema changes happen through migrations — never ad hoc edits.
+- Preserve constraints and data integrity.
+- Consider indexes for changed query access patterns.
+- Use transactions when a set of writes must succeed or fail together.
+- Never fabricate tables, columns or relationships.
+
+Deeper guidance: docs/DATABASE.md
+
+<!-- ai-framework:project-notes -->

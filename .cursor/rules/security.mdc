@@ -1,0 +1,18 @@
+---
+description: Security rules — untrusted input, server-side authorization, secret hygiene.
+globs:
+alwaysApply: true
+---
+
+# Security
+
+- Treat all external/user-controlled input as untrusted.
+- Enforce authorization server-side at resource/action boundaries.
+- Never put secrets in source, logs, fixtures, examples or prompts.
+- Use parameterised/query-builder mechanisms rather than constructing executable input manually.
+- Treat user-controlled URLs, files and paths as security-sensitive.
+- Preserve tenant/user isolation.
+
+Deep checks: skills/security/SKILL.md · docs/SECURITY.md
+
+<!-- ai-framework:project-notes -->

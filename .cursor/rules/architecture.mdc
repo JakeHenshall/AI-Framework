@@ -1,0 +1,17 @@
+---
+description: Architecture guardrails for every project — inspect before adding, keep boundaries explicit.
+globs:
+alwaysApply: true
+---
+
+# Architecture
+
+- Inspect existing boundaries before adding new layers or services.
+- Reuse established patterns where sensible.
+- Prefer simple, explicit designs over speculative abstraction.
+- Do not move responsibilities across layers casually.
+- Significant architecture changes require docs/ADR updates (see docs/decisions/).
+
+Deeper guidance: AGENTS.md · docs/ARCHITECTURE.md · skills/architecture/SKILL.md
+
+<!-- ai-framework:project-notes -->

@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Pre-push hook: full verification before sharing commits.
+# Install: git config core.hooksPath .githooks
+#
+# INACTIVE by default — enable with the command above. Runs only commands
+# that exist; skips silently (with a notice) when they don't.
+
+set -uo pipefail
+
+echo "[pre-push] running repository verification..."
+if [ -x "scripts/verify.sh" ]; then
+  exec scripts/verify.sh
+elif [ -f "scripts/verify.sh" ]; then
+  bash scripts/verify.sh
+else
+  echo "[pre-push] scripts/verify.sh not found — nothing to verify. Consider adding it."
+  exit 0
+fi
