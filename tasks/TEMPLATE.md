@@ -1,3 +1,4 @@
+<!-- ai-framework:managed:start -->
 # Task: <short name>
 
 > Copy this file for each new task. Delete sections that genuinely don't apply; keep the rest honest and specific.
@@ -67,3 +68,4 @@ Defaults that always apply:
 
 - Investigate unknown dependencies/constraints before implementing.
 - If requirements conflict with authoritative architecture/contracts, surface the conflict instead of resolving silently.
+<!-- ai-framework:managed:end -->

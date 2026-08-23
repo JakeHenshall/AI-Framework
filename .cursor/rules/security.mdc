@@ -4,6 +4,7 @@ globs:
 alwaysApply: true
 ---
 
+<!-- ai-framework:managed:start -->
 # Security
 
 - Treat all external/user-controlled input as untrusted.
@@ -13,6 +14,14 @@ alwaysApply: true
 - Treat user-controlled URLs, files and paths as security-sensitive.
 - Preserve tenant/user isolation.
 
-Deep checks: skills/security/SKILL.md · docs/SECURITY.md
+Deep checks: .agents/skills/security/SKILL.md · docs/SECURITY.md · security-reviewer subagent (.cursor/agents/)
+<!-- ai-framework:managed:end -->
 
-<!-- ai-framework:project-notes -->
+<!-- ai-framework:project:start -->
+
+<!-- ai-framework:project:end -->
+<!-- ai-framework:managed:end -->
+
+<!-- ai-framework:project:start -->
+
+<!-- ai-framework:project:end -->

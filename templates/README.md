@@ -2,7 +2,7 @@
 
 > TODO: DEFINE — one sentence describing what this project is.
 
-This repository uses the **AI Framework**: a shared operating system of docs, rules, skills and reviewer agents for humans and AI coding agents. The framework files were scaffolded from AI Framework v0.1.0.
+This repository uses the **AI Framework**: a shared operating system of docs, rules, agent skills, reviewer subagents and enforcement hooks for humans and AI coding agents. The framework files were scaffolded from AI Framework v1.0.0.
 
 ## Core stack
 
@@ -59,10 +59,7 @@ Before substantial work, an agent should:
 2. Read relevant `/docs` files.
 3. Read the current task specification in `/tasks`, where present.
 4. Inspect existing code/patterns before implementing.
-5. Use relevant specialist skills (`/skills`) and reviewers (`/agents`) for higher-risk changes.
+5. Use the relevant specialist skills (`.agents/skills/`) and reviewer subagents (`.cursor/agents/`) for higher-risk changes.
 6. Run the repository verification command (`scripts/verify.sh`) before declaring completion.
 
-The full source-of-truth hierarchy lives below.
-
-<!-- ai-framework:project-notes -->
-Add repository-specific notes below. Everything above is framework-canonical template content.
+The full source-of-truth model lives below.

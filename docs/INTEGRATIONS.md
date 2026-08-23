@@ -1,3 +1,4 @@
+<!-- ai-framework:managed:start -->
 # Integrations
 
 > Every external system this product talks to. If it is not listed here, it does not exist — new integrations are added here as part of the change that introduces them.
@@ -30,7 +31,9 @@
 ## Related
 
 - Environment variables for integrations: `.env.example`
-- Security review of external calls: `../skills/security/SKILL.md`
+- Security review of external calls: `../.agents/skills/security/SKILL.md`
+<!-- ai-framework:managed:end -->
 
-<!-- ai-framework:project-notes -->
+<!-- ai-framework:project:start -->
 Add project-specific integration notes below. Everything above is framework-canonical.
+<!-- ai-framework:project:end -->

@@ -1,3 +1,9 @@
+---
+name: architecture
+description: Architecture review procedure. Use when a change introduces or moves services, layers, abstractions, data ownership or public contracts.
+---
+
+<!-- ai-framework:managed:start -->
 # Skill: Architecture Review
 
 ## Purpose & when this applies
@@ -53,3 +59,4 @@ Recommendation: concrete realignment
 ```
 
 End with exactly one line: `FINDINGS` or `PASS`.
+<!-- ai-framework:managed:end -->

@@ -1,3 +1,4 @@
+<!-- ai-framework:managed:start -->
 # Deployment
 
 > How builds reach each environment, and how they come back. Describes what **is** wired up today.
@@ -35,6 +36,8 @@ Differences between environments (config, data, credentials, scale) are document
 - Never ship secrets with artefacts; configuration comes from the environment (see `.env.example` conventions).
 - A deploy that cannot be rolled back needs an explicit, written justification.
 - Post-deploy verification runs after every production release.
+<!-- ai-framework:managed:end -->
 
-<!-- ai-framework:project-notes -->
+<!-- ai-framework:project:start -->
 Add project-specific deployment notes below. Everything above is framework-canonical.
+<!-- ai-framework:project:end -->

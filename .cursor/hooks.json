@@ -1,0 +1,44 @@
+{
+  "_readme": [
+    "Native Cursor agent hooks (project level). Loaded automatically from",
+    ".cursor/hooks.json in trusted workspaces; cloud agents run them too.",
+    "",
+    "Contract (https://cursor.com/docs/hooks):",
+    "  * Scripts receive event JSON on stdin, may print a JSON decision on stdout.",
+    "  * Exit 0 = success (use printed JSON); exit 2 = block; other codes =",
+    "    hook failed -> action proceeds (fail-open).",
+    "  * Paths are relative to the PROJECT ROOT.",
+    "",
+    "Policy:",
+    "  * Guards here are advisory-fast and fail-open: a crashed guard must not",
+    "    make every shell command unusable. Genuinely irreversible operations",
+    "    get 'deny' or 'ask'; everything else stays silent.",
+    "  * Keep hook scripts fast (<1s typical), quiet on success, dependency-free",
+    "    apart from bash + optional python3."
+  ],
+  "version": 1,
+  "hooks": {
+    "beforeShellExecution": [
+      {
+        "command": ".cursor/hooks/verify-dangerous-command.sh",
+        "timeout": 10
+      }
+    ],
+    "afterFileEdit": [
+      {
+        "command": ".cursor/hooks/after-edit.sh",
+        "timeout": 10
+      },
+      {
+        "command": ".cursor/hooks/secret-check.sh",
+        "timeout": 10
+      }
+    ],
+    "subagentStop": [
+      {
+        "command": ".cursor/hooks/subagent-stop.sh",
+        "timeout": 10
+      }
+    ]
+  }
+}

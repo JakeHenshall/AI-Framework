@@ -4,14 +4,23 @@ globs:
 alwaysApply: true
 ---
 
+<!-- ai-framework:managed:start -->
 # Testing
 
 - Changed behaviour gets proportionate coverage.
-- Bug fixes get regression tests where practical.
+- Every bug fix should include a regression test that fails before the fix and passes afterwards. If automated coverage is genuinely not reasonably possible, document why, how the fix was verified, and the residual risk.
 - Cover meaningful unhappy paths and boundaries.
 - Never remove or weaken a test purely to get green checks.
 - Run only real project commands; report failures accurately.
 
-Deeper guidance: skills/testing/SKILL.md · docs/TESTING.md
+Deeper guidance: .agents/skills/testing/SKILL.md · docs/TESTING.md · test-reviewer subagent (.cursor/agents/)
+<!-- ai-framework:managed:end -->
 
-<!-- ai-framework:project-notes -->
+<!-- ai-framework:project:start -->
+
+<!-- ai-framework:project:end -->
+<!-- ai-framework:managed:end -->
+
+<!-- ai-framework:project:start -->
+
+<!-- ai-framework:project:end -->

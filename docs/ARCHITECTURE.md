@@ -1,3 +1,4 @@
+<!-- ai-framework:managed:start -->
 # Architecture
 
 > How this system is actually structured today. This document describes **current reality**; proposals belong under a clearly labelled "Proposed" heading and become real only together with code, tests and an ADR.
@@ -39,6 +40,8 @@ TODO: DEFINE — a short prose walkthrough of how a request/job travels through 
 ## Proposed (not yet built)
 
 - None documented.
+<!-- ai-framework:managed:end -->
 
-<!-- ai-framework:project-notes -->
+<!-- ai-framework:project:start -->
 Add project-specific architecture notes below. Everything above is framework-canonical.
+<!-- ai-framework:project:end -->

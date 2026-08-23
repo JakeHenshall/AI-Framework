@@ -1,3 +1,4 @@
+<!-- ai-framework:managed:start -->
 # Auth
 
 > How identity and permission work in this system. Authentication and authorization are documented separately because they answer different questions: **authentication proves who you are; authorization decides what you may do.**
@@ -23,7 +24,7 @@
 
 - Client-side checks (hidden buttons, disabled fields, route guards) are UX only — they are never the security control.
 - Every new protected endpoint/action defines its authorization requirement explicitly before merge.
-- Privilege escalation paths (role changes, impersonation, admin actions) get security review — see `skills/security/SKILL.md`.
+- Privilege escalation paths (role changes, impersonation, admin actions) get security review — see `../.agents/skills/security/SKILL.md`.
 - Deny by default: absence of an allow rule means deny.
 
 ## Machine-to-machine
@@ -35,8 +36,10 @@
 ## Related
 
 - Endpoint-level requirements: [API.md](API.md)
-- Threats and review checklist: [SECURITY.md](SECURITY.md) and `skills/security/SKILL.md`
+- Threats and review checklist: [SECURITY.md](SECURITY.md) and `../.agents/skills/security/SKILL.md`
 - Tenant/user data isolation: [SECURITY.md](SECURITY.md)
+<!-- ai-framework:managed:end -->
 
-<!-- ai-framework:project-notes -->
+<!-- ai-framework:project:start -->
 Add project-specific auth notes below. Everything above is framework-canonical.
+<!-- ai-framework:project:end -->

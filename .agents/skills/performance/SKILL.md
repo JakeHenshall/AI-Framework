@@ -1,3 +1,9 @@
+---
+name: performance
+description: Performance review procedure. Use when changes touch query patterns, hot paths, loops over collections, payload sizes, background processing, caching or frontend rendering.
+---
+
+<!-- ai-framework:managed:start -->
 # Skill: Performance Review
 
 ## Purpose & when this applies
@@ -54,3 +60,4 @@ Recommendation: concrete change
 ```
 
 Note positive observations where genuinely useful. End with exactly one line: `FINDINGS` or `PASS`.
+<!-- ai-framework:managed:end -->

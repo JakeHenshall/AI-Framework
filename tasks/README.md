@@ -1,3 +1,4 @@
+<!-- ai-framework:managed:start -->
 # Tasks
 
 Task specifications live here — short, self-contained documents that give any agent (or human) everything needed to do one piece of work well.
@@ -22,3 +23,4 @@ Task specifications live here — short, self-contained documents that give any 
 | --- | --- |
 | [TEMPLATE.md](TEMPLATE.md) | Copy for each new task |
 | `completed/` | Finished task specs |
+<!-- ai-framework:managed:end -->

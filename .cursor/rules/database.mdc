@@ -4,6 +4,7 @@ globs:
 alwaysApply: true
 ---
 
+<!-- ai-framework:managed:start -->
 # Database
 
 - Inspect the authoritative schema/migrations before writing queries.
@@ -13,6 +14,14 @@ alwaysApply: true
 - Use transactions when a set of writes must succeed or fail together.
 - Never fabricate tables, columns or relationships.
 
-Deeper guidance: docs/DATABASE.md
+Deeper guidance: docs/DATABASE.md · .agents/skills/architecture/SKILL.md
+<!-- ai-framework:managed:end -->
 
-<!-- ai-framework:project-notes -->
+<!-- ai-framework:project:start -->
+
+<!-- ai-framework:project:end -->
+<!-- ai-framework:managed:end -->
+
+<!-- ai-framework:project:start -->
+
+<!-- ai-framework:project:end -->

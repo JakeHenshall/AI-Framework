@@ -1,3 +1,4 @@
+<!-- ai-framework:managed:start -->
 # 000 — ADR template
 
 > Copy this file to the next free number (`001-short-title.md`). Do not edit this template for project-specific needs; extend your copy.
@@ -42,3 +43,4 @@ At least one real alternative is mandatory. "We did what we always do" is not a 
 ## Links
 
 Relevant issues, tasks, docs or prior ADRs.
+<!-- ai-framework:managed:end -->

@@ -1,6 +1,7 @@
+<!-- ai-framework:managed:start -->
 # Security
 
-> The standing security posture of this system and the rules every change must uphold. Deep-dive procedures live in `../skills/security/SKILL.md`; this page records decisions and current reality.
+> The standing security posture of this system and the rules every change must uphold. Deep-dive procedures live in `../.agents/skills/security/SKILL.md`; this page records decisions and current reality.
 
 ## Principles
 
@@ -39,8 +40,10 @@ TODO: DEFINE — who to notify, how to rotate secrets, how to communicate during
 ## Related
 
 - Auth model: [AUTH.md](AUTH.md)
-- Review procedure: `../skills/security/SKILL.md`
+- Review procedure: `../.agents/skills/security/SKILL.md`
 - What must never be logged: [OBSERVABILITY.md](OBSERVABILITY.md)
+<!-- ai-framework:managed:end -->
 
-<!-- ai-framework:project-notes -->
+<!-- ai-framework:project:start -->
 Add project-specific security notes below. Everything above is framework-canonical.
+<!-- ai-framework:project:end -->

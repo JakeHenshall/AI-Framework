@@ -1,3 +1,9 @@
+---
+name: testing
+description: Testing review procedure. Use when reviewing test changes or judging whether an implementation diff carries adequate coverage.
+---
+
+<!-- ai-framework:managed:start -->
 # Skill: Testing Review
 
 ## Purpose & when this applies
@@ -16,7 +22,7 @@ Use when reviewing test changes, or when judging whether an implementation diff 
 Mark N/A explicitly per item:
 
 - Changed behaviour has appropriate tests.
-- Bug fixes include regression tests where practical (the test fails without the fix).
+- Bug fixes include a regression test that fails before the fix and passes afterwards. Where automated regression coverage is genuinely not reasonably possible, the diff documents why, how the fix was verified, and what residual regression risk remains.
 - Happy path plus meaningful unhappy paths covered.
 - Validation failures and boundary values exercised.
 - Authorization/ownership boundaries tested (who may not do what).
@@ -54,3 +60,4 @@ Recommendation: concrete test to add/change
 ```
 
 Note positive observations where genuinely useful. End with exactly one line: `FINDINGS` or `PASS`.
+<!-- ai-framework:managed:end -->

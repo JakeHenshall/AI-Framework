@@ -1,3 +1,4 @@
+<!-- ai-framework:managed:start -->
 # Architecture Decision Records
 
 Short-lived chat messages are where architectural context goes to die. Decisions that shape this codebase are recorded here as ADRs.
@@ -27,3 +28,4 @@ Small, easily-reversible choices do not need one. When unsure, prefer writing it
 2. Fill every section — "Alternatives considered" is mandatory, not decoration.
 3. Status starts at `Proposed`; becomes `Accepted` when the team agrees.
 4. Superseded ADRs stay in place with a link to their successor; they are history, not garbage.
+<!-- ai-framework:managed:end -->

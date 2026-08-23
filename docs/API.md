@@ -1,3 +1,4 @@
+<!-- ai-framework:managed:start -->
 # API
 
 > The public contract of this system: endpoints, payloads, errors and expectations for consumers. Describes what **is** shipped; drafts belong under "Proposed".
@@ -55,6 +56,8 @@
 - Auth model: [AUTH.md](AUTH.md)
 - Underlying data: [DATABASE.md](DATABASE.md)
 - Rate limits & quotas: TODO: DEFINE
+<!-- ai-framework:managed:end -->
 
-<!-- ai-framework:project-notes -->
+<!-- ai-framework:project:start -->
 Add project-specific API notes below. Everything above is framework-canonical.
+<!-- ai-framework:project:end -->

@@ -1,0 +1,31 @@
+---
+description: Core operating rules — implementation reality vs intended contracts, smallest coherent change, honest verification.
+globs:
+alwaysApply: true
+---
+
+<!-- ai-framework:managed:start -->
+# Core
+
+- Read AGENTS.md before your first change each session; it links everything else.
+- Prefer the smallest coherent change that solves the task. No unrelated refactors.
+- Never fabricate APIs, database fields, env vars, packages or platform capabilities.
+- Handle failures explicitly; never swallow errors.
+- Keep secrets out of code, logs, examples and prompts.
+- Update docs when public behaviour, architecture or data model changes; proposals are clearly labelled as proposed.
+
+## Implementation reality vs intended contract
+
+Two kinds of statement live in a repository:
+
+- **Implementation reality** — what exists now: running code, schema, infrastructure.
+- **Intended contract** — what should exist: accepted requirements, ADRs, documented API/data/auth/security contracts, the accepted task spec.
+
+If they conflict, do NOT automatically resolve in favour of either. Surface the discrepancy, then determine whether: (A) the implementation is wrong — fix it towards the contract; (B) the documentation is stale — update it; (C) the requirement changed — propose the change via ADR/task first; or (D) the discrepancy is intentional and documented — cite where. For security discrepancies, treat the stricter interpretation as binding until a human decides.
+
+Deeper guidance: AGENTS.md · README.md (source-of-truth model)
+<!-- ai-framework:managed:end -->
+
+<!-- ai-framework:project:start -->
+
+<!-- ai-framework:project:end -->

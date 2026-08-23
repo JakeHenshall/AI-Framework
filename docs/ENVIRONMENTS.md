@@ -1,3 +1,4 @@
+<!-- ai-framework:managed:start -->
 # Environments
 
 > The environments this system runs in and how they differ. Secrets live in secret managers/real `.env` files that are never committed — only `.env.example` placeholders belong in git.
@@ -32,6 +33,8 @@ Real setup steps based on actual tooling live in the root `README.md`; keep them
 
 - Variable inventory: `.env.example`
 - Deployment pipeline: [DEPLOYMENT.md](DEPLOYMENT.md)
+<!-- ai-framework:managed:end -->
 
-<!-- ai-framework:project-notes -->
+<!-- ai-framework:project:start -->
 Add project-specific environment notes below. Everything above is framework-canonical.
+<!-- ai-framework:project:end -->

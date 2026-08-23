@@ -1,3 +1,9 @@
+---
+name: security
+description: Security review procedure. Use for authentication, authorization, external input, output encoding, injection, file handling, webhooks, payments, secrets, dependencies and tenant boundaries.
+---
+
+<!-- ai-framework:managed:start -->
 # Skill: Security Review
 
 ## Purpose & when this applies
@@ -29,7 +35,7 @@ Work through every item; mark N/A explicitly where it does not apply (applicable
 12. **Cross-user/cross-tenant isolation** — new queries/endpoints scoped to the requesting principal.
 13. **Sensitive information exposure** — logs/errors/analytics free of secrets and personal data.
 14. **Webhooks** — signature verification, replay protection, idempotent processing where relevant.
-15. **Dependency/supply-chain changes** — additions justified, versions pinned, sources trusted.
+15. **Dependency/supply-chain changes** — additions justified, versions/lockfiles follow the ecosystem's established reproducibility strategy, sources trusted.
 16. **Payment/admin/security-sensitive flows** — extra scrutiny on money, permissions and data export.
 
 ## Evidence rules
@@ -63,3 +69,4 @@ Recommendation: concrete fix
 ```
 
 Note positive observations where genuinely useful. End with exactly one line: `FINDINGS` (any finding exists) or `PASS` (checklist completed clean).
+<!-- ai-framework:managed:end -->

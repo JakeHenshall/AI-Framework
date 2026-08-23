@@ -1,3 +1,4 @@
+<!-- ai-framework:managed:start -->
 # Performance
 
 > Performance expectations and how changes are judged. Evidence over intuition: optimisations are justified by measured or clearly evidenced risk, not theory.
@@ -31,6 +32,8 @@
 
 - Query/index guidance: [DATABASE.md](DATABASE.md)
 - Review checklist: `../skills/performance/SKILL.md`
+<!-- ai-framework:managed:end -->
 
-<!-- ai-framework:project-notes -->
+<!-- ai-framework:project:start -->
 Add project-specific performance notes below. Everything above is framework-canonical.
+<!-- ai-framework:project:end -->

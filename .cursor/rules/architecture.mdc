@@ -4,6 +4,7 @@ globs:
 alwaysApply: true
 ---
 
+<!-- ai-framework:managed:start -->
 # Architecture
 
 - Inspect existing boundaries before adding new layers or services.
@@ -12,6 +13,14 @@ alwaysApply: true
 - Do not move responsibilities across layers casually.
 - Significant architecture changes require docs/ADR updates (see docs/decisions/).
 
-Deeper guidance: AGENTS.md · docs/ARCHITECTURE.md · skills/architecture/SKILL.md
+Deeper guidance: AGENTS.md · docs/ARCHITECTURE.md · .agents/skills/architecture/SKILL.md
+<!-- ai-framework:managed:end -->
 
-<!-- ai-framework:project-notes -->
+<!-- ai-framework:project:start -->
+
+<!-- ai-framework:project:end -->
+<!-- ai-framework:managed:end -->
+
+<!-- ai-framework:project:start -->
+
+<!-- ai-framework:project:end -->

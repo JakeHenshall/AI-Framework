@@ -1,3 +1,9 @@
+---
+name: debugging
+description: Debugging procedure for any failure: bug report, flaky test, production error or inexplicable behaviour. Mandatory reproduce-hypothesise-root-cause process.
+---
+
+<!-- ai-framework:managed:start -->
 # Skill: Debugging
 
 ## Purpose & when this applies
@@ -20,7 +26,7 @@ Use when investigating any failure: bug report, flaky test, production error, in
 5. Test hypotheses one at a time, each against evidence.
 6. Identify root cause — not merely the first symptom that responds to a change.
 7. Implement the smallest safe fix at the correct layer.
-8. Add regression coverage where practical — a fix whose test fails without it is complete; one without such a test is not.
+8. Add regression coverage — every bug fix should include a regression test that fails before the fix and passes afterwards. Where automated regression coverage is genuinely not reasonably possible, document why, how the fix was verified, and what residual regression risk remains.
 9. Re-run relevant checks and adjacent behaviour (the fix's blast radius).
 10. Document unresolved uncertainty in the handoff.
 
@@ -49,3 +55,4 @@ Residual risk / uncertainty:
 ```
 
 End with exactly one line: `RESOLVED` or `UNRESOLVED` (with documented uncertainty).
+<!-- ai-framework:managed:end -->

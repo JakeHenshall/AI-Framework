@@ -1,3 +1,4 @@
+<!-- ai-framework:managed:start -->
 # Accessibility
 
 > How this project makes user-facing interfaces usable by everyone. Default target: **WCAG 2.2 AA** unless the repository explicitly states a different standard here.
@@ -42,6 +43,8 @@ Known gaps are recorded honestly below rather than hidden.
 
 - Review checklist: `../skills/accessibility/SKILL.md`
 - Product users/roles: [PRODUCT.md](PRODUCT.md)
+<!-- ai-framework:managed:end -->
 
-<!-- ai-framework:project-notes -->
+<!-- ai-framework:project:start -->
 Add project-specific accessibility notes below. Everything above is framework-canonical.
+<!-- ai-framework:project:end -->

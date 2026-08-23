@@ -1,3 +1,4 @@
+<!-- ai-framework:managed:start -->
 # Database
 
 > The authoritative data model. **Migrations/schema are the source of truth** — if this document and a migration disagree, the migration wins and this doc gets updated.
@@ -46,6 +47,8 @@
 
 - Query performance expectations: [PERFORMANCE.md](PERFORMANCE.md)
 - Schema-touching review checklist: `../skills/architecture/SKILL.md`
+<!-- ai-framework:managed:end -->
 
-<!-- ai-framework:project-notes -->
-Add project-specific data notes below. Everything above is framework-canonical.
+<!-- ai-framework:project:start -->
+Add project-specific database notes below. Everything above is framework-canonical.
+<!-- ai-framework:project:end -->

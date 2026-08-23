@@ -1,3 +1,9 @@
+---
+name: accessibility
+description: Accessibility review procedure. Use whenever a change affects user-facing UI: markup, components, styling of interactive elements, forms, dialogs, navigation or motion.
+---
+
+<!-- ai-framework:managed:start -->
 # Skill: Accessibility Review
 
 ## Purpose & when this applies
@@ -57,3 +63,4 @@ Recommendation: concrete fix
 ```
 
 End with exactly one line: `FINDINGS` or `PASS`.
+<!-- ai-framework:managed:end -->

@@ -1,10 +1,10 @@
 # AGENTS.md — Repository Operating Constitution
 
-This file is the universal behavioural contract for any AI agent (and any human) working in this repository. Read it before your first change each session. It is deliberately short: deeper rules live in `/docs`, `/skills`, `/agents` and `.cursor/rules`, and this file links to them instead of duplicating them.
+This file is the universal behavioural contract for any AI agent (and any human) working in this repository. Read it before your first change each session. It is deliberately short: deeper rules live in `/docs`, specialist procedures in `.agents/skills/`, reviewer subagents in `.cursor/agents/`, and Cursor-specific enforcement in `.cursor/rules/` and `.cursor/hooks.json`. This file links to them instead of duplicating them.
 
 Stacks vary — Laravel, JS/TS, Rust, Swift, Python, anything else — but these rules apply regardless of stack. Facts about *this* repository live in `/docs`; if something is not documented there it is unknown: verify it in the code or mark it `TODO: DEFINE`. Never invent project-specific details.
 
-<!-- ai-framework:managed file="AGENTS.md" version="0.1.0" -->
+<!-- ai-framework:managed:start -->
 
 ## Before changing code
 
@@ -31,10 +31,26 @@ Stacks vary — Laravel, JS/TS, Rust, Swift, Python, anything else — but these
 
 - Run the tests, linting, formatting, static analysis and type checks that actually exist — start from the repository's verification entry point (`scripts/verify.sh` where present, else the commands in `README.md`). Never claim a check passed that you did not run.
 - Review the diff for accidental edits and generated noise.
-- Add regression coverage for bug fixes where reasonably possible.
+- Every bug fix should include a regression test that fails before the fix and passes afterwards. Where automated regression coverage is genuinely not reasonably possible, document why, how the fix was verified, and what residual regression risk remains.
 - Update docs when behaviour or architecture changed.
 - Create an ADR in `docs/decisions/` for significant architectural decisions.
 - Report what changed, why, verification performed, known risks and follow-ups.
+
+## When implementation reality and intended contracts disagree
+
+Two different kinds of statement live in this repository:
+
+- **Implementation reality** — what exists right now: running code, database schema, infrastructure. It can be observed, but observation does not make it *correct*.
+- **Intended contract** — what *should* exist: accepted requirements, accepted ADRs, documented API/data/auth/security contracts in `/docs`, and the currently accepted task specification.
+
+If implementation reality conflicts with an intended contract, **do not automatically resolve the conflict in favour of either side**. Surface the discrepancy, then determine which of these holds:
+
+1. **A. The implementation is wrong** — fix the code (with tests) to satisfy the contract.
+2. **B. The documentation is stale** — update the docs to match deliberate, already-accepted behaviour.
+3. **C. The requirement changed** — propose the contract change through an ADR or task update before implementing it.
+4. **D. The discrepancy is intentional and documented** — cite where it is documented; change nothing.
+
+A bug in the code does not become policy by existing. Conversely, do not "fix" code towards a contract without checking whether the contract itself was superseded. For security and authorization discrepancies specifically: treat the stricter interpretation as binding until a human decides, and raise the discrepancy prominently rather than quietly picking a side.
 
 ## Always forbidden
 
@@ -52,13 +68,16 @@ Stacks vary — Laravel, JS/TS, Rust, Swift, Python, anything else — but these
 | Topic | Authoritative source |
 | --- | --- |
 | Product, architecture, contracts | `/docs` |
-| Specialist review procedures | `/skills` |
-| Reviewer roles and output format | `/agents` |
-| Cursor-specific enforcement | `.cursor/rules` |
+| Specialist review procedures | `.agents/skills/` |
+| Reviewer subagents and output format | `.cursor/agents/` |
+| Cursor rules / hooks / subagent enforcement | `.cursor/` |
 | Current working state and handoffs | `.ai/` |
 | Task specifications | `/tasks` |
 
-If two authoritative sources disagree, surface the conflict — do not silently pick whichever is convenient. The full source-of-truth hierarchy is defined in `README.md`.
+If two authoritative sources disagree, surface the conflict and follow *When implementation reality and intended contracts disagree* above — do not silently pick whichever is convenient. The full source-of-truth model is defined in `README.md`.
 
-<!-- ai-framework:project-notes -->
+<!-- ai-framework:managed:end -->
+
+<!-- ai-framework:project:start -->
 Add repository-specific amendments below. Everything above is framework-canonical.
+<!-- ai-framework:project:end -->

@@ -1,3 +1,4 @@
+<!-- ai-framework:managed:start -->
 # Testing
 
 > How this repository proves behaviour. Tests are part of the definition of done, not an afterthought.
@@ -16,7 +17,7 @@
 ## Expectations
 
 - Changed behaviour gets proportionate coverage.
-- Bug fixes get regression tests wherever practical — a fix without a test that fails without it is unfinished.
+- Every bug fix gets a regression test that fails before the fix and passes afterwards. Where automated regression coverage is genuinely not reasonably possible, document why, how the fix was verified, and what residual regression risk remains.
 - Cover meaningful unhappy paths: validation failures, boundary values, authorization and ownership boundaries, external dependency failures/timeouts/retries where relevant.
 - Concurrency, idempotency and time-sensitive behaviour get coverage where risk exists.
 
@@ -38,6 +39,8 @@
 
 - Review checklist for test changes: `../skills/testing/SKILL.md`
 - Verification entry point: [../scripts/verify.sh](../scripts/verify.sh)
+<!-- ai-framework:managed:end -->
 
-<!-- ai-framework:project-notes -->
+<!-- ai-framework:project:start -->
 Add project-specific testing notes below. Everything above is framework-canonical.
+<!-- ai-framework:project:end -->
